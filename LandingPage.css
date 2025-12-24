@@ -1,0 +1,174 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #061b3a;
+}
+
+.landing-container {
+  min-height: 100vh;
+  color: white;
+  background: linear-gradient(135deg, #061b3a, #0a3d7c);
+}
+
+/* NAVBAR */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 60px;
+}
+
+.logo-text {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.nav-links {
+  display: flex;
+  gap: 32px;
+  list-style: none;
+}
+
+.nav-actions {
+  display: flex;
+  gap: 16px;
+}
+
+.btn-outline {
+  background: transparent;
+  border: 1px solid #2b6cb0;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+.btn-primary {
+  background: #1e88ff;
+  border: none;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 8px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 70px 60px 40px;
+}
+
+.hero-left {
+  max-width: 620px;
+}
+
+.hero-left h1 {
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 1.25;
+  margin-bottom: 22px;
+}
+
+.hero-left h1 strong {
+  font-weight: 700;
+}
+
+.highlight {
+  color: #1e88ff;
+}
+
+.hero-left p {
+  font-size: 16px;
+  opacity: 0.85;
+  margin-bottom: 32px;
+}
+
+.btn-white {
+  background: white;
+  color: #0a3d7c;
+  padding: 14px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  border: none;
+}
+
+/* HERO RIGHT IMAGES */
+.hero-right {
+  position: relative;
+  width: 440px;
+  height: 340px;
+}
+
+.image-circle {
+  position: absolute;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.image-circle.large {
+  width: 220px;
+  height: 220px;
+  top: 0;
+  left: 100px;
+}
+
+.image-circle.small {
+  width: 180px;
+  height: 180px;
+  bottom: -20px;
+  right: 0;
+}
+
+.image-card {
+  position: absolute;
+  width: 300px;
+  top: 120px;
+  left: 0;
+  border-radius: 16px;
+  overflow: hidden;
+}
+
+.image-circle img,
+.image-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* STATS – RIGHT SIDE */
+.stats {
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+  padding: 40px 60px;
+}
+
+.stat-card {
+  width: 200px;
+  padding: 28px;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.stat-card h3 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+/* FLOATING MENU */
+.floating-menu {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #1e88ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
